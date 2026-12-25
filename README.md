@@ -1,19 +1,33 @@
 
 <div align="center">
 
-# Building Arabic-First AI Workflows
+# MAKAROV
+
+### Building Arabic-First AI Workflows
 
 ![Profile Views](https://komarev.com/ghpvc/?username=VM-Makarov&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
+---
+
 <div align="center">
 
-![SAUDI ARABIA](https://img.shields.io/badge/LOCATION-SAUDI_ARABIA-007A3D?style=for-the-badge)
-![JOBLESS](https://img.shields.io/badge/JOB-JOBLESS-555555?style=for-the-badge)
+![LOCATION](https://img.shields.io/badge/LOCATION-SAUDI_ARABIA-16834A?style=for-the-badge)
+![JOB](https://img.shields.io/badge/JOB-JOBLESS-E67E22?style=for-the-badge)
 ![DISCORD](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![OPEN SOURCE](https://img.shields.io/badge-OPEN_SOURCE-2563EB?style=for-the-badge)
+![OPEN SOURCE](https://img.shields.io/badge/OPEN_SOURCE-2563EB?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-EXPLORATION-8A2BE2?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+## ABOUT ME
+
+Interested in software engineering, graphics programming, AI and gaming technology.
 
 </div>
 
@@ -27,12 +41,27 @@
 
 </div>
 
+---
+
 <div align="center">
 
-### CONNECT
+## TECHNICAL INTERESTS
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=sharp&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-Graphics-blue?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Technology-8A2BE2?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+## CONNECT
 
 [![GitHub](https://img.shields.io/badge/GITHUB-VM--Makarov-181717?style=for-the-badge&logo=github)](https://github.com/VM-Makarov)
 
-[![Discord](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord)](https://discord.com/users/az42)
+![Discord](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord)
 
 </div>
