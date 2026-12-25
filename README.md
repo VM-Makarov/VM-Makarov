@@ -13,7 +13,6 @@
 ![JOBLESS](https://img.shields.io/badge/JOB-JOBLESS-555555?style=for-the-badge)
 ![DISCORD](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![OPEN SOURCE](https://img.shields.io/badge-OPEN_SOURCE-2563EB?style=for-the-badge)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-EXPLORATION-8A2BE2?style=for-the-badge)
 
 </div>
