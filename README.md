@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**VM-Makarov/VM-Makarov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Building Arabic-First AI Workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Profile Views](https://komarev.com/ghpvc/?username=VM-Makarov&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
+
+<div align="center">
+
+![SAUDI ARABIA](https://img.shields.io/badge/LOCATION-SAUDI_ARABIA-007A3D?style=for-the-badge)
+![JOBLESS](https://img.shields.io/badge/JOB-JOBLESS-555555?style=for-the-badge)
+![DISCORD](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![OPEN SOURCE](https://img.shields.io/badge-OPEN_SOURCE-2563EB?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![AI](https://img.shields.io/badge/AI-EXPLORATION-8A2BE2?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+## CURRENT PROJECT
+
+[![Ultimate Scale](https://img.shields.io/badge/ULTIMATE_SCALE-Game_Graphics_%26_Performance-ff4328?style=for-the-badge)](https://github.com/VM-Makarov/Ultimate-Scale)
+
+</div>
+
+<div align="center">
+
+### CONNECT
+
+[![GitHub](https://img.shields.io/badge/GITHUB-VM--Makarov-181717?style=for-the-badge&logo=github)](https://github.com/VM-Makarov)
+
+[![Discord](https://img.shields.io/badge/DISCORD-az42-5865F2?style=for-the-badge&logo=discord)](https://discord.com/users/az42)
+
+</div>
